@@ -28,7 +28,7 @@ button {
 }
 
 .container {
-  max-width: 400px;
+  max-width: 600px;
   margin: 120px auto;
   padding: 20px;
 }
@@ -47,7 +47,7 @@ button {
   padding: 5px 10px;
   color: #eee;
   font-weight: 700;
-  border-radius: 3px;
+  border-radius: 0.3em;
   display: block;
   margin: 20px 0;
   transition: 0.1s;
@@ -63,4 +63,30 @@ hr {
   color: #0b2a3c;
   background-color: #0b2a3c;
   height: 3px;
+}
+
+.hidden {
+  display: none;
+}
+
+.password-fields {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.password-field-1,
+.password-field-2 {
+  padding: 5px 15px;
+  background-color: #001524;
+  color: #4cc9f0;
+  flex: 1;
+  text-align: center;
+  border-radius: 0.3em;
+}
+
+.password-field-1:hover,
+.password-field-2:hover {
+  cursor: pointer;
 }
