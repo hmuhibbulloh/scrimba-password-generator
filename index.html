@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>
+        Generate a <br /><span class="highlighted-txt">random password</span>
+      </h1>
+      <p>Never use an insecure password again.</p>
+      <span>Include</span>
+      <label for="numbers">numbers</label>
+      <input type="checkbox" id="numbers" checked />
+      <label for="characters">characters</label>
+      <input type="checkbox" id="characters" checked />
+      <div>
+        <label for="length">Password length: </label>
+        <select id="length">
+          <option value="6">6</option>
+          <option value="8">8</option>
+          <option selected value="15">15</option>
+          <option value="20">20</option>
+        </select>
+      </div>
+      <button>Generate passwords</button>
+      <hr />
+      <div>
+        <div class="password-field hidden"></div>
+        <div class="passowrd-field hidden"></div>
+      </div>
+    </div>
+  </body>
+</html>

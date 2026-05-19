@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica,
+    Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+
+  background-color: #000814;
+  color: #eee;
+  line-height: 1.5;
+}
+
+input,
+button {
+  font-family: inherit;
+}
+
+.highlighted-txt {
+  color: #4cc9f0;
+}
+
+button {
+  background-color: #4cc9f0;
+}
+
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+  line-height: 1;
+}
+
+.container p:first-of-type {
+  margin-bottom: 20px;
+}
+
+button {
+  border: none;
+  padding: 5px 10px;
+  color: #eee;
+  font-weight: 700;
+  border-radius: 3px;
+  display: block;
+  margin: 20px 0;
+  transition: 0.1s;
+}
+
+button:hover {
+  background-color: #62b6cb;
+  cursor: pointer;
+}
+
+hr {
+  margin: 20px 0;
+  color: #0b2a3c;
+  background-color: #0b2a3c;
+  height: 3px;
+}
